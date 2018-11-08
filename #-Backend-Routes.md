@@ -7,22 +7,18 @@
 ## API Endpoints
 
 ### `users`
-+ `GET /api/users` - returns the user information of displayed chirps and for the User Search feature
++ `GET /api/user` - returns the user portfolio of stocks and the stock search feature, and links to watch lists
 + `POST /api/users` - sign up
 
 ### `session`
 + `POST /api/session` - log in
 + `DELETE /api/session` - log out
 
-### `chirps`
-+ `GET /api/chirps` - returns relevant chirps (filtered by `data`/`params`)
-+ `GET /api/chirps/:id` - returns chirp
-+ `POST /api/chirps` - creates a chirp
-+ `PATCH /api/chirps/:id` - edit a chirp
-+ `DELETE /api/chirps/:id` - remove a chirp
+### `stocks`
++ `GET /api/stocks` - returns relevant stocks (filtered by `data`/`params`)
++ `GET /api/stock/:id` - returns particular stock and its information
++ `POST /api/stock` - subscribes current user to a stock
++ `PATCH /api/stocks/:id` - edit a subscribed stock's notes and possibly create notifications based on stocks price
++ `DELETE /api/stocks/:id` - remove a stock from watchlist or portfolio
 
-### `likes`
-+ `POST /api/chirps/:chirp_id/likes` - like a chirp
-+ `DELETE /api/chirps/:chirp_id/likes` - unlike a chirp
 
-Note: likes does not include a `GET` route because we will have these routes render the `api/chirps/show.json.jbuilder` view. See [Sample State](sample-state).
