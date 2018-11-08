@@ -1,4 +1,13 @@
 Welcome to the MonteCristo wiki!
 
 
-1. Stuff
+# Monte Cristo Design Documents
+
+[Monte Cristo Live]()
+
++ [MVP list](mvp-list)
++ [Schema](schema)
++ [Sample State](sample-state)
++ [Frontend routes and components](frontend-routes)
++ [Backend routes](backend-routes)
+
