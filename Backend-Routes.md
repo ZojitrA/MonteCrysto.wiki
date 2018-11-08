@@ -7,7 +7,7 @@
 ## API Endpoints
 
 ### `users`
-+ `GET /api/user` - returns the user portfolio of stocks and the stock search feature, and links to watch lists
++ `GET /api/user/:id` - returns the user portfolio of stocks and the stock search feature, and links to watch lists
 + `POST /api/users` - sign up
 
 ### `session`
