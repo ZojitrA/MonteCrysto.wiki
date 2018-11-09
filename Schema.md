@@ -14,30 +14,31 @@
 + index on `username, unique: true`
 + index on `session_token, unique: true`
   
-## `chirps`
+## `stocks`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `body`               | string    | not null                       |
-| `author_id`          | integer   | not null, indexed, foreign key |
+| `ticker`               | string    | not null                       |
+| `company_name`          | string   | not null, indexed, foreign key |
+| `market_cap`          | integer   | not null, indexed, foreign key |
+| `current_price`          | integer   | not null, indexed, foreign key |
+| `popularity`          | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
 + `author_id` references `users`
 + index on `author_id`
   
-## `likes`
+## `watchlists`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | integer   | not null, indexed, foreign key |
-| `chirp_id`        | integer   | not null, indexed, foreign key |             
+| `stock_id`        | integer   | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + `user_id` references `users`  
-+ `chirp_id` references `chirps`
-+ index on `[:chirp_id, :user_id], unique: true`
++ `stock_id` references `stocks`
++ index on `[:stock_id, :user_id], unique: true`
 + index on `:user_id, unique: true`
-
-// We don't need a separate index for `chirp_id` because the first index adds it for us.
