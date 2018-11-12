@@ -1,9 +1,9 @@
-Welcome to the MonteCristo wiki!
+Welcome to the MonteCrysto wiki!
 
 
-# Monte Cristo Design Documents
+# Monte Crysto Design Documents
 
-[Monte Cristo Live]()
+[Monte Crysto Live]()
 
 + [MVP list](mvp-list)
 + [Schema](schema)
