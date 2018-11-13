@@ -1,6 +1,6 @@
 # MVP List
 
-Monte Cristo, a Twitter clone, is an online brokerage that allows users to purchase and sell shares of publicly traded companies and research at a basic level these companies through watch lists, news links, and real time stock information.
+Monte Cristo, a Robin Hood clone, is an online brokerage that allows users to purchase and sell shares of publicly traded companies and research at a basic level these companies through watch lists, news links, and real time stock information.
 
 ### 1. Hosting on Heroku (11/11/2018)
 
